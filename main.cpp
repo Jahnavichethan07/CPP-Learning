@@ -18,6 +18,22 @@ int main()
     Initial();
     std::cout<<"hello world"<<std::endl;
     std::cout<<MultiplyAndLog(9,9);
+
+    //Arithematic Operations
+    int a=10;
+    int b=7;
+    cout<<"Sum:"<<a+b<<endl;
+    cout<<"Difference:"<<a-b<<endl;
+    cout<<"Product:"<<a*b<<endl;
+    cout<<"Division:"<<a/b<<endl;
+    cout<<"Modulus:"<<a%b<<endl;
+    cout<<"Pre increment:"<<a++<<endl;
+    cout<<"Post increment"<<++b<<endl;
+    cout<<"After pre increment:"<<a<<endl;
+    cout<<"Pre decrement:"<<a--<<endl;
+    cout<<"Post decrement"<<--b<<endl;
+    cout<<"After pre decrement:"<<a<<endl;
+    
     std::cin.get();
 }
 
