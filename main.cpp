@@ -35,11 +35,29 @@ int main()
     cout<<"After pre decrement:"<<a<<endl;
 
     //Relational Operations
-    int a=3, b=4;
+    int x=3, y=4;
     cout<<(a==b)<<endl;
     cout<<(a!=b)<<endl;
     cout<<(a>=b)<<endl;
     cout<<(a<=b)<<endl;
+
+    //Logical Operations
+    int a1,b1;
+    a1=0,b1=10;
+    cout<<(a1&&b1)<<endl;
+    cout<<(a1||b1)<<endl;
+    cout<<(!a1)<<endl;
+
+    //Bitwise Operations
+    int x1,y1;
+    x1=0,y1=1;
+    cout<<(~x1)<<endl;
+    cout<<(~y1)<<endl;
+    cout<<(x1&y1)<<endl;
+    cout<<(x1|y1)<<endl;
+    cout<<(x1^y1)<<endl;
+    cout<<(x1<<y1)<<endl;
+    cout<<(y1>>x1)<<endl;
     
     std::cin.get();
 }
