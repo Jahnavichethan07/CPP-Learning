@@ -33,6 +33,13 @@ int main()
     cout<<"Pre decrement:"<<a--<<endl;
     cout<<"Post decrement"<<--b<<endl;
     cout<<"After pre decrement:"<<a<<endl;
+
+    //Relational Operations
+    int a=3, b=4;
+    cout<<(a==b)<<endl;
+    cout<<(a!=b)<<endl;
+    cout<<(a>=b)<<endl;
+    cout<<(a<=b)<<endl;
     
     std::cin.get();
 }
